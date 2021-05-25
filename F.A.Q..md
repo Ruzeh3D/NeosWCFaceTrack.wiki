@@ -4,14 +4,11 @@
 -: The program tells me it connected but nothing's happening!  
 +: Make sure your camera isn't being used by anything else and that you're getting an image from it. If you're in the dark, it might have trouble identifying your face from the background, so light up your environment a bit.
 
-
 -: Sometimes the character does expressions I'm not making. How do I get rid of these unwanted expressions?  
 +: You can adjust the expression thresholds by opening an inspector window and browsing through the Config node, try adjusting them until you feel comfortable with it's detection.
 
-
 -: I adjusted the expressions and it works fine, but I have to do that on every avatar I want to apply the face tracking to!  
 +: Instead of adjusting the Config node in the avatar, you should make a copy of the Setup, edit the Config node inside the Template node with your preferred values, and save that. Whenever you install that copy to a new avatar, it will come preset with your configuration.
-
 
 -: I've got an issue that I can't solve! Help?  
 +: You could contact either of us through the ingame setup, by clicking on a name in the credits.
