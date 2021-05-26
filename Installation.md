@@ -40,7 +40,7 @@ You don't need to fill out all of the slots! Here is a list of all supported WCF
 
 |Other fields |Descriptions|
 |-------|-----------------|
-|[`Gaze`](https://github.com/Ruz-eh/NeosWCFaceTrack/wiki/Advanced-Installation#blink)  |What your eyes are looking at. This will always be the Eye Manager Slot Rotation|
+|[`Gaze`](https://github.com/Ruz-eh/NeosWCFaceTrack/wiki/Advanced-Installation#gaze)  |What your eyes are looking at. This will always be the Eye Manager Slot Rotation|
 |`Gaze Sensitivity`  |A measure of how sensitive the gaze detection is on an XY place. (from 1 to 0) *Unless you absolutely have to, don't modify this.*|
 |`Head Proxy Target Rotation`  |The forward direction of your head. This will always be the Head Proxy Target Slot Rotation|
 |`IK Solver Head Target` |The Head Target Slot under the Avatar's IK component. This is experimental, you can leave this empty|
