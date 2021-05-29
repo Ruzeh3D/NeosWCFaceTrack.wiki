@@ -10,5 +10,8 @@
 -: I adjusted the expressions and it works fine, but I have to do that on every avatar I want to apply the face tracking to!  
 +: Instead of adjusting the Config node in the avatar, you should make a copy of the Setup, edit the Config node inside the Template node with your preferred values, and save that. Whenever you install that copy to a new avatar, it will come preset with your configuration.
 
+-: I've set up the blink fields correctly but my character isn't blinking.  
++: Some avatars might not drive the blinking with the EyeCloseOverrides, in that case you will need to find the specific blink blendshapes and assign those instead. Make sure they're not driven beforehand (the value is purple when a value is driven)  
+
 -: I've got an issue that I can't solve! Help?  
-+: You could contact either of us through the ingame setup, by clicking on a name in the credits.
++: You could contact either of us through the ingame setup, by clicking on a name in the credits.  
