@@ -4,6 +4,9 @@
 -: The program tells me it connected but nothing's happening!  
 +: Make sure your camera isn't being used by anything else and that you're getting an image from it. If you're in the dark, it might have trouble identifying your face from the background, so light up your environment a bit.
 
+-: I've set up the system but the avatar's head gets in the way and I can't see anything.  
++: You might wanna set up a Near Clip by following [ProbablePrime's video](https://www.youtube.com/watch?v=U1HuZ10M0AQ). If you don't wanna set it up, you may try changing the Head Proxy's Target Z position, to bring the head backwards.
+
 -: Sometimes the character does expressions I'm not making. How do I get rid of these unwanted expressions?  
 +: You can adjust the expression thresholds by opening an inspector window and browsing through the Config node, try adjusting them until you feel comfortable with it's detection.
 
