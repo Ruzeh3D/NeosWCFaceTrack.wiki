@@ -42,19 +42,19 @@ You don't need to fill out all of the slots! Here is a list of all supported WCF
 |-------|-----------------|
 |[`Gaze`](https://github.com/Ruz-eh/NeosWCFaceTrack/wiki/Advanced-Installation#gaze)  |What your eyes are looking at. This will always be the Eye Manager Slot Rotation|
 |`Gaze Sensitivity`  |A measure of how sensitive the gaze detection is on an XY place. (from 1 to 0) *Unless you absolutely have to, don't modify this.*|
-|`Head Proxy Target Rotation`  |The forward direction of your head. This will always be the Head Proxy Target Slot Rotation|
-|`IK Solver Head Target` |The Head Target Slot under the Avatar's IK component. This is experimental, you can leave this empty|
+|`Head Proxy Target Rotation`  |The forward direction of your head. This will always be the Head Proxy Target Slot Rotation.|
+|`IK Solver Head Target` |The Head Target Slot under the Avatar's VRIK spine component.|
 
 ## Step Three: Final Touches
 
 Once you have dropped all of your desired Visemes onto the Canvas, you're ready to setup! There are 2 final things to do here:
 1) While *in the avatar*, click on the "Setup!" button at the bottom. 
-2) If you specified the "IK Solver Head Target", you'll need to click the button once after Setup. Weird but that's the only way we can set this up realistically ¯\_(ツ)_/¯ 
 
 ![](https://github.com/dfgHiatus/NeosWCFaceTrack/blob/master/Images/inst_5.png)
 
 ## Step Three: The Fun Part
 
-Finally, run **run.bat** under the Binary folder and follow the prompts. This will open a terminal window displaying the status of the program. 
+Finally, run **run.bat** under the Binary folder and follow the prompts. This will open a terminal window displaying the status of the program.  
+Alternatively, run **facetrackerNeos.exe** and it will run with all the default values.
 
 Ideally, it should print "Got Frame". If this is the case, it's working! Now go make a funny face :D
