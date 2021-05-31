@@ -57,4 +57,4 @@ Once you have dropped all of your desired Visemes onto the Canvas, you're ready 
 Finally, run **run.bat** under the Binary folder and follow the prompts. This will open a terminal window displaying the status of the program.  
 Alternatively, run **facetrackerNeos.exe** and it will run with all the default values.
 
-Ideally, it should print "Got Frame". If this is the case, it's working! Now go make a funny face :D
+Ideally, it should print "Got Tracking". If this is the case, it's working! Now go make a funny face :D
