@@ -46,14 +46,16 @@ You don't need to fill out all of the slots! Here is a list of all supported WCF
 |[`Head Proxy Target Rotation`](https://github.com/Ruz-eh/NeosWCFaceTrack/wiki/Advanced-Installation#head-proxys-target-rotation)  |The forward direction of your head. This will always be the Head Proxy Target Slot Rotation.|
 |[`IK Solver Head Target`](https://github.com/Ruz-eh/NeosWCFaceTrack/wiki/Advanced-Installation#ik-solver-head-target) |The Head Target Slot under the Avatar's VRIK spine component.|
 
-## Step Three: Final Touches
+(These links will show you where you should grab those specific fields from)
 
-Once you have dropped all of your desired Visemes onto the Canvas, you're ready to setup! There are 2 final things to do here:
+## Step Three: Final Step
+
+Once you have dropped all of your desired Visemes onto the Canvas, you're ready to setup! There is only one thing to do:
 1) While *in the avatar*, click on the "Setup!" button at the bottom. 
 
 ![](https://github.com/Ruz-eh/NeosWCFaceTrack/blob/master/Images/inst_5.png)
 
-## Step Three: The Fun Part
+## Step Four: The Fun Part
 
 Finally, run **run.bat** under the Binary folder and follow the prompts. This will open a terminal window displaying the status of the program.  
 Alternatively, run **facetrackerNeos.exe** and it will run with all the default values.
