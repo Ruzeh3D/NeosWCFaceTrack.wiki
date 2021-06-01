@@ -35,16 +35,16 @@ You don't need to fill out all of the slots! Here is a list of all supported WCF
 |`Eyebrows Down`  |Lowering the eyebrows|
 |`Eyebrows Sad`  |Softening the brows, an saddened expression. Finnicky and experimental, be careful with this one. |
 |`Eyebrows Angry`  |Furrowing the brows, an angered expression. Finnicky and experimental, be careful with this one. |
-|[`LeftEyeCloseOverride`](https://github.com/Ruz-eh/NeosWCFaceTrack/wiki/Advanced-Installation#blink)	|Closing the left eyelid|
-|[`RightEyeCloseOverride`](https://github.com/Ruz-eh/NeosWCFaceTrack/wiki/Advanced-Installation#blink)	|Closing the right eyelid|
+|[`LeftEyeCloseOverride`](https://github.com/Ruz-eh/NeosWCFaceTrack/wiki/Advanced-Installation#blink--blink-intervals)	|Closing the left eyelid|
+|[`RightEyeCloseOverride`](https://github.com/Ruz-eh/NeosWCFaceTrack/wiki/Advanced-Installation#blink--blink-intervals)	|Closing the right eyelid|
 
 |Other fields |Descriptions|
 |-------|-----------------|
 |[`Gaze`](https://github.com/Ruz-eh/NeosWCFaceTrack/wiki/Advanced-Installation#gaze)  |What your eyes are looking at. This will always be the Eye Manager Slot Rotation|
 |`Gaze Sensitivity`  |A measure of how sensitive the gaze detection is on an XY place. (from 1 to 0) *Unless you absolutely have to, don't modify this.*|
-|`BlinkInterval`  |Both the Min and Max should be set up to their [respective field](https://github.com/Ruz-eh/NeosWCFaceTrack/wiki/Advanced-Installation#blink) in the Eye Manager.|
-|`Head Proxy Target Rotation`  |The forward direction of your head. This will always be the Head Proxy Target Slot Rotation.|
-|`IK Solver Head Target` |The Head Target Slot under the Avatar's VRIK spine component.|
+|[`BlinkInterval`](https://github.com/Ruz-eh/NeosWCFaceTrack/wiki/Advanced-Installation#blink--blink-intervals)  |Both the Min and Max should be set up to their respective field in the Eye Manager.|
+|[`Head Proxy Target Rotation`](https://github.com/Ruz-eh/NeosWCFaceTrack/wiki/Advanced-Installation#head-proxys-target-rotation)  |The forward direction of your head. This will always be the Head Proxy Target Slot Rotation.|
+|[`IK Solver Head Target`](https://github.com/Ruz-eh/NeosWCFaceTrack/wiki/Advanced-Installation#ik-solver-head-target) |The Head Target Slot under the Avatar's VRIK spine component.|
 
 ## Step Three: Final Touches
 
