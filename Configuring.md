@@ -2,7 +2,7 @@
 
 You can open an inspector window and navigate to your avatar > WCFaceTrack > Config node and in each of the child nodes there will be some options you can set up to your liking. The ones that may interest you are the Center Hotkey, Position Drift To Center, Blink Combine Eyes, and each of the thresholds for the mouth and eyebrow features. It's advised to change the thresholds, as the default values may more than likely not be suitable for your specific face shape and environment.
 
-Fields of interest are marked on this page with an asterisk and a bigger font size.
+Fields of interest are marked on this page with an asterisk and a bigger font size.  
 If you're unsure about a field, you can keep the default values.
 
 # Config nodes
