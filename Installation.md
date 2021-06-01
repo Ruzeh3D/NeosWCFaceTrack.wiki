@@ -61,5 +61,5 @@ Finally, run **run.bat** under the Binary folder and follow the prompts. This wi
 Alternatively, run **facetrackerNeos.exe** and it will run with all the default values.
 
 Ideally, it should print "Got Tracking". If this is the case, it's working!
-Afterwards, you should recenter the head by looking straight ahead and pressing the Tilde (`) key, and you should be set!
+Afterwards, you should recenter the head by looking straight ahead and pressing the Backslash (\) key, and you should be set!
 Now go make a funny face :D
