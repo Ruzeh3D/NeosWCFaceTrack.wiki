@@ -16,12 +16,12 @@ It will spawn the public folder "WCFaceTrack ", which contains the WCFaceTrack I
 
 Take a second to admire the marvelous UIX canvas that has just spawned out in front of you. Next, use a Developer's ToolTip to inspect your avatar and locate your Visemes/Blendshapes (typically found under your Avatar's Body). 
 
-![](https://github.com/dfgHiatus/NeosWCFaceTrack/blob/master/Images/inst_2.png)
-![](https://github.com/dfgHiatus/NeosWCFaceTrack/blob/master/Images/inst_3.png)
+![](https://github.com/Ruz-eh/NeosWCFaceTrack/blob/master/Images/inst_2.png)
+![](https://github.com/Ruz-eh/NeosWCFaceTrack/blob/master/Images/inst_3.png)
 
 From here, drag your desired Visemes onto the UIX canvas. You'll see the canvas buttons turn green when they've been inserted, you can always undo a placement if you make a mistake.
 
-![](https://github.com/dfgHiatus/NeosWCFaceTrack/blob/master/Images/inst_4.png)
+![](https://github.com/Ruz-eh/NeosWCFaceTrack/blob/master/Images/inst_4.png)
 
 You don't need to fill out all of the slots! Here is a list of all supported WCFaceTrack Visemes:
 
@@ -51,7 +51,7 @@ You don't need to fill out all of the slots! Here is a list of all supported WCF
 Once you have dropped all of your desired Visemes onto the Canvas, you're ready to setup! There are 2 final things to do here:
 1) While *in the avatar*, click on the "Setup!" button at the bottom. 
 
-![](https://github.com/dfgHiatus/NeosWCFaceTrack/blob/master/Images/inst_5.png)
+![](https://github.com/Ruz-eh/NeosWCFaceTrack/blob/master/Images/inst_5.png)
 
 ## Step Three: The Fun Part
 
