@@ -27,21 +27,22 @@ You don't need to fill out all of the slots! Here is a list of all supported WCF
 
 |Expressions	|Expression Description|
 |-------|-----------------|
-|[`Blink Left`](https://github.com/Ruz-eh/NeosWCFaceTrack/wiki/Advanced-Installation#blink)	|Opening/closing the left eyelid|
-|[`Blink Right`](https://github.com/Ruz-eh/NeosWCFaceTrack/wiki/Advanced-Installation#blink)	|Opening/closing the right eyelid|
-|`Mouth Small`	|Making a pouty face/puckering the lips|
-|`Mouth Wide`	|Stretching the lips horizontally, ear to ear|
 |`Mouth Open`	|Opening the jaw|
-|`Mouth Closed`	|Closing the jaw with some effort. Not to be confused with a neutral expression|
+|`Raise Lips`	|Raising the lips while they're closed.|
+|`Mouth Wide/Smile`	|Stretching the lips horizontally, ear to ear. Usually triggers on a smile!|
+|`Mouth Small/Pout`	|Making a pouty face/puckering the lips|
 |`Eyebrows Up`  |Raising the eyebrows|
 |`Eyebrows Down`  |Lowering the eyebrows|
-|`Eyebrows Angry`  |Furrowing the brows, an angered expression|
-|`Eyebrows Sad`  |Softening the brows, an saddened expression|
+|`Eyebrows Sad`  |Softening the brows, an saddened expression. Finnicky and experimental, be careful with this one. |
+|`Eyebrows Angry`  |Furrowing the brows, an angered expression. Finnicky and experimental, be careful with this one. |
+|[`LeftEyeCloseOverride`](https://github.com/Ruz-eh/NeosWCFaceTrack/wiki/Advanced-Installation#blink)	|Closing the left eyelid|
+|[`RightEyeCloseOverride`](https://github.com/Ruz-eh/NeosWCFaceTrack/wiki/Advanced-Installation#blink)	|Closing the right eyelid|
 
 |Other fields |Descriptions|
 |-------|-----------------|
 |[`Gaze`](https://github.com/Ruz-eh/NeosWCFaceTrack/wiki/Advanced-Installation#gaze)  |What your eyes are looking at. This will always be the Eye Manager Slot Rotation|
 |`Gaze Sensitivity`  |A measure of how sensitive the gaze detection is on an XY place. (from 1 to 0) *Unless you absolutely have to, don't modify this.*|
+|`BlinkInterval`  |Both the Min and Max should be set up to their [respective field](https://github.com/Ruz-eh/NeosWCFaceTrack/wiki/Advanced-Installation#blink) in the Eye Manager.|
 |`Head Proxy Target Rotation`  |The forward direction of your head. This will always be the Head Proxy Target Slot Rotation.|
 |`IK Solver Head Target` |The Head Target Slot under the Avatar's VRIK spine component.|
 
