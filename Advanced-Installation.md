@@ -7,7 +7,7 @@ You should always grab these fields by where the name's displayed, not the space
 First locate your Eye Manager node. It should be in your avatar > CenteredRoot > RootNode > [Your Armature] > Navigate down till you find the Head node > Eye Manager
 The Blink fields should be set to their respective eye close override inside the Eye Manager component. The Blink Interval fields should be right below them.
 
-![](NeosWCFaceTrack/tree/master/Images/locateBlink.png)
+![](https://github.com/Ruz-eh/NeosWCFaceTrack/tree/master/Images/locateBlink.png)
 
 ## Gaze
 
