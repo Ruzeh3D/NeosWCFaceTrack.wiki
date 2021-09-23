@@ -1,7 +1,7 @@
 # Installation
 ## Step Zero: Getting a copy WCFaceTrack
 
-This page covers the installation process for avatars within NeosVR. This section presumes you have basic knowledge of NeosVR tools (such as the NeosVR Developer's ToolTip).
+This page covers the installation process for avatars within NeosVR. This section assumes you have basic knowledge of NeosVR tools (such as the NeosVR Developer's ToolTip).
 
 To get WCFaceTrack working, download the [latest release](https://github.com/Ruz-eh/NeosWCFaceTrack/releases) and locate the file **run.bat** under the **Binary** folder. This is what you'll run later!
 
