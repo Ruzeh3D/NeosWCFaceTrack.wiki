@@ -57,9 +57,9 @@ Once you have dropped all of your desired Visemes onto the Canvas, you're ready 
 
 ## Step Four: The Fun Part
 
-Finally, run **run.bat** under the Binary folder and follow the prompts. This will open a terminal window displaying the status of the program.  
-Alternatively, run **facetrackerNeos.exe** and it will run with all the default values.
+Finally, run `run.bat` under the `Binary` folder and follow the prompts. This will open a terminal window displaying the status of the program.  
+Alternatively, run `facetrackerNeos.exe` and it will run with all the default values.
 
 Ideally, it should print "Got Tracking". If this is the case, it's working!
-Afterwards, you should recenter the head by looking straight ahead and pressing the Backslash (\) key, and you should be set!
+Afterwards, you should recenter the head by looking straight ahead and pressing the Backslash (\\) key, and you should be set!
 Now go make a funny face :D
