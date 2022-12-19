@@ -7,7 +7,7 @@ If you're unsure about a field, you can keep the default values.
 
 ## Center Hotkey
 
-![](https://github.com/Ruz-eh/NeosWCFaceTrack/blob/master/Images/configHotkey.png)
+![](https://github.com/Ruzeh3D/NeosWCFaceTrack/blob/master/Images/configHotkey.png)
 
 ### CenterPosAndRot *
 * The defined button will be the hotkey to recenter the head's position and rotation. It should be pressed after setting the system on an avatar, and whenever you shuffle in your seat to a resting position while looking straight at the screen.
@@ -15,7 +15,7 @@ If you're unsure about a field, you can keep the default values.
 ***
 ## Position
 
-![](https://github.com/Ruz-eh/NeosWCFaceTrack/blob/master/Images/configPos.png)
+![](https://github.com/Ruzeh3D/NeosWCFaceTrack/blob/master/Images/configPos.png)
 
 SetPosition
 * Press the value checkbox to recenter the avatar's position. The Center Hotkey automatically presses this.
@@ -38,7 +38,7 @@ Position Drift Speed
 ***
 ## Rotation
 
-![](https://github.com/Ruz-eh/NeosWCFaceTrack/blob/master/Images/configRot.png)
+![](https://github.com/Ruzeh3D/NeosWCFaceTrack/blob/master/Images/configRot.png)
 
 SetRotation
 * Press the value checkbox to recenter the avatar's rotation. The Center Hotkey automatically presses this.
@@ -53,7 +53,7 @@ Rotation Offset
 
 ## Tracking interval
 
-![](https://github.com/Ruz-eh/NeosWCFaceTrack/blob/master/Images/configFPS.png)
+![](https://github.com/Ruzeh3D/NeosWCFaceTrack/blob/master/Images/configFPS.png)
 
 TrackingInterval
 * This is the interval at which the system works. The default value is roughly equal to 18 FPS, which is a good balance between performance and accuracy. If you've got the CPU processing power to spare, you could try decreasing this value to increase tracking fidelity, though keep in mind Neos is very CPU intensive. The formula for getting the value is 1/[Desired FPS]. For example, if you'd like to track at 25 fps, the needed value is 0.04, calculated from 1/25.
@@ -65,7 +65,7 @@ TrackingInterval
 
 ## Blink
 
-![](https://github.com/Ruz-eh/NeosWCFaceTrack/blob/master/Images/configBlink.png)
+![](https://github.com/Ruzeh3D/NeosWCFaceTrack/blob/master/Images/configBlink.png)
 
 ### Blink Combine Eyes *
 * If enabled, both eyes' blink state will be synchronized. Effectively disables winking, but may look subjectively better.
@@ -77,7 +77,7 @@ TrackingInterval
 
 ## Mouth Thresholds
 
-![](https://github.com/Ruz-eh/NeosWCFaceTrack/blob/master/Images/configMouth.png)
+![](https://github.com/Ruzeh3D/NeosWCFaceTrack/blob/master/Images/configMouth.png)
 
 Same as the previous thresholds, they allow you to customize how much you need to do an action for it to start driving the specified blendshape.
 
@@ -85,7 +85,7 @@ Same as the previous thresholds, they allow you to customize how much you need t
 
 ## Eyebrows Thresholds
 
-![](https://github.com/Ruz-eh/NeosWCFaceTrack/blob/master/Images/configEyebrows.png)
+![](https://github.com/Ruzeh3D/NeosWCFaceTrack/blob/master/Images/configEyebrows.png)
 
 Same as the previous thresholds, they allow you to customize how much you need to do an action for it to start driving the specified blendshape.
 Of note, the Steep Up and Steep Down are the saddened and angry eyebrow expressions respectively.
@@ -95,7 +95,7 @@ The Steep Up and Steep Down are finnicky, and might require special attention wh
 
 ## Gaze
 
-![](https://github.com/Ruz-eh/NeosWCFaceTrack/blob/master/Images/configGaze.png)
+![](https://github.com/Ruzeh3D/NeosWCFaceTrack/blob/master/Images/configGaze.png)
 
 ### Gaze Offset *
 * Can be set to offset the direction your eyes look when looking straight ahead.
